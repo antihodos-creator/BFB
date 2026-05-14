@@ -1,0 +1,13 @@
+{
+    "api_id": "22326447",
+    "api_hash": "ff5fdd6ad8e37428cc3283103f9cabac",
+    "phone": "+380997122519",
+    "channel_id": "-1003888754680",
+    "min_profit": 20.0,
+    "min_confidence": 80.0,
+    "is_running": true,
+    "pending_code": null,
+    "pending_password": null,
+    "auth_command": null,
+    "phone_code_hash": "7fa3fe4e5e09978455"
+}
